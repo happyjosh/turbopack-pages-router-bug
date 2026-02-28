@@ -1,0 +1,21 @@
+{
+  "name": "turbopack-pages-router-bug",
+  "version": "1.0.0",
+  "description": "Demo: Turbopack + Pages Router hydration delay when tab opened in background",
+  "scripts": {
+    "dev": "next dev --turbopack -p 4000",
+    "dev:webpack": "next dev -p 4000",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^16.1.6",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.0.0"
+  }
+}
